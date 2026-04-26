@@ -1,0 +1,7 @@
+body { font-family: sans-serif; background: #1a1a1a; color: white; text-align: center; }
+.video-wrapper { position: relative; display: inline-block; }
+#webcam { width: 640px; border-radius: 10px; transform: scaleX(-1); }
+#status-box { margin-top: 20px; font-size: 1.5rem; font-weight: bold; }
+.danger { color: #ff4757; }
+.safe { color: #2ed573; }
+#start-btn { padding: 10px 20px; margin-top: 10px; cursor: pointer; border-radius: 5px; border: none; background: #3498db; color: white; }
